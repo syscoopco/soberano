@@ -1,4 +1,4 @@
-v2.1.4.2 ViBu Edition Candidate Release
+v2.1.4.2 ViBu Edition
 
 New: In order.zul, now it is possible to delay a process run allocation for production. That means, to lock an ordered item 
 	round for it not to allocate its production the next time Produce button is pushed. It remains locked until the user unlock
